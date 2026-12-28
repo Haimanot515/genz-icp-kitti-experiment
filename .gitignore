@@ -1,0 +1,23 @@
+# ROS and build outputs
+build/
+install/
+log/
+.colcon/
+.ros/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Large datasets and recordings
+*.bag
+*.db3
+*.zip
+*.pcd
+*.bin
+
+# System/editor files
+.DS_Store
+*~
+*.swp
